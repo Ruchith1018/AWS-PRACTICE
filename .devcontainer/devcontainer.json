@@ -1,0 +1,4 @@
+{
+  "name": "AWS CLI Setup",
+  "postCreateCommand": "bash .devcontainer/install-aws.sh"
+}
