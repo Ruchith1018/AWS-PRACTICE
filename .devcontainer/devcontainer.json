@@ -1,4 +1,4 @@
 {
-  "name": "AWS CLI Setup",
+  "name": "AWS Workspace Setup",
   "postCreateCommand": "bash .devcontainer/install-aws.sh"
 }
