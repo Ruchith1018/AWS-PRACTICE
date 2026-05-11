@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+
+# if [ -z "$1" ]; then
+#     echo "No Bucket name Provided"
+#     exit 1
+# fi
+
+aws s3api list-buckets \
+--query Buckets[].Name \
+--output text
